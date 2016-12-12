@@ -22,10 +22,10 @@
 [parse()](../wiki/parse)  
 
 # Properties
-[millisecond()](../wiki/millisecond) 
-[second()](../wiki/second) 
-[minute()](../wiki/minute) 
-[hour()](../wiki/hour) 
-[date()](../wiki/date) 
-[month()](../wiki/month) 
-[year()](../wiki/year) 
+[millisecond()](../wiki/millisecond)  
+[second()](../wiki/second)  
+[minute()](../wiki/minute)  
+[hour()](../wiki/hour)  
+[date()](../wiki/date)  
+[month()](../wiki/month)  
+[year()](../wiki/year)  

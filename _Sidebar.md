@@ -18,8 +18,4 @@
 [isUtc()](../wiki/isutc)  
 [parse()](../wiki/parse)  
 
-
-
-
 # Properties
-[CheckBox](../wiki/checkbox)  

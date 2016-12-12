@@ -4,6 +4,7 @@
 # Methods
 
 [add()](../wiki/add)  
+[subtract()](../wiki/subtract)  
 [difference()](../wiki/difference)  
 [format()](../wiki/format)  
 [isBetween()](../wiki/isbetween)  
@@ -12,7 +13,6 @@
 [isGreaterOrEqual()](../wiki/isgreaterorequal)  
 [isLess()](../wiki/isless)  
 [isLessOrEqual()](../wiki/islessorequal)  
-[subtract()](../wiki/subtract)  
 [valueOf()](../wiki/valueof)  
 
 # Methods (static)

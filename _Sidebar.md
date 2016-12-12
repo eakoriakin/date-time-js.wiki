@@ -2,15 +2,18 @@
 [new DateTime()](../wiki/parse) 
 
 # Methods
-[format()](../wiki/format)  
-[valueOf()](../wiki/valueof)  
+
+[add()](../wiki/add)  
 [difference()](../wiki/difference)  
+[format()](../wiki/format)  
+[isBetween()](../wiki/isbetween)  
 [isEqual()](../wiki/isequal)  
-[isLess()](../wiki/isless)  
-[isLessOrEqual()](../wiki/islessorequal)  
 [isGreater()](../wiki/isgreater)  
 [isGreaterOrEqual()](../wiki/isgreaterorequal)  
-[isBetween()](../wiki/isbetween)  
+[isLess()](../wiki/isless)  
+[isLessOrEqual()](../wiki/islessorequal)  
+[subtract()](../wiki/subtract)  
+[valueOf()](../wiki/valueof)  
 
 # Methods (static)
 [isDate()](../wiki/isdate)  
@@ -19,3 +22,10 @@
 [parse()](../wiki/parse)  
 
 # Properties
+[millisecond()](../wiki/millisecond) 
+[second()](../wiki/second) 
+[minute()](../wiki/minute) 
+[hour()](../wiki/hour) 
+[date()](../wiki/date) 
+[month()](../wiki/month) 
+[year()](../wiki/year) 

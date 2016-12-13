@@ -23,7 +23,6 @@
 [createEmpty()](../wiki/createEmpty())  
 [isDate()](../wiki/isDate())  
 [isDateTime()](../wiki/isDateTime())  
-[isUtc()](../wiki/isUtc())  
 [parse()](../wiki/parse())  
 [parseTimeZone()](../wiki/parseTimeZone())  
 

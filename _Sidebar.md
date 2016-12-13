@@ -13,6 +13,8 @@
 [isGreaterOrEqual()](../wiki/isgreaterorequal)  
 [isLess()](../wiki/isless)  
 [isLessOrEqual()](../wiki/islessorequal)  
+[isEmpty()](../wiki/isempty)  
+[isUtc()](../wiki/isutc)  
 [toDate()](../wiki/todate)  
 [toUtc()](../wiki/toutc)  
 [valueOf()](../wiki/valueof)  

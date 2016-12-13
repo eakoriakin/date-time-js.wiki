@@ -2,9 +2,9 @@
 [new DateTime()](../wiki/parse) 
 
 # Methods
-
 [add()](../wiki/add)  
 [subtract()](../wiki/subtract)  
+[copy()](../wiki/copy)  
 [difference()](../wiki/difference)  
 [format()](../wiki/format)  
 [isBetween()](../wiki/isbetween)  
@@ -16,6 +16,7 @@
 [valueOf()](../wiki/valueof)  
 
 # Methods (static)
+[createEmpty()](../wiki/createempty)  
 [isDate()](../wiki/isdate)  
 [isDateTime()](../wiki/isdatetime)  
 [isUtc()](../wiki/isutc)  

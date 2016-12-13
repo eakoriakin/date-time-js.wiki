@@ -30,6 +30,7 @@
 [millisecond()](../wiki/millisecond())  
 [millisecond(millisecond)](../wiki/millisecond(millisecond))  
 [second()](../wiki/second())  
+[second(second)](../wiki/second(second))  
 [minute()](../wiki/minute())  
 [hour()](../wiki/hour())  
 [date()](../wiki/date())  

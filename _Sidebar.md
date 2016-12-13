@@ -13,6 +13,8 @@
 [isGreaterOrEqual()](../wiki/isgreaterorequal)  
 [isLess()](../wiki/isless)  
 [isLessOrEqual()](../wiki/islessorequal)  
+[toDate()](../wiki/todate)  
+[toUtc()](../wiki/toutc)  
 [valueOf()](../wiki/valueof)  
 
 # Methods (static)

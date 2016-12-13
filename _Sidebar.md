@@ -27,13 +27,13 @@
 [parseTimeZone()](../wiki/parseTimeZone())  
 
 # Properties
+[date()](../wiki/date())  
+[hour()](../wiki/hour())  
 [millisecond()](../wiki/millisecond())  
 [millisecond(millisecond)](../wiki/millisecond(millisecond))  
+[minute()](../wiki/minute())  
+[month()](../wiki/month())  
+[offset()](../wiki/offset())  
 [second()](../wiki/second())  
 [second(second)](../wiki/second(second))  
-[minute()](../wiki/minute())  
-[hour()](../wiki/hour())  
-[date()](../wiki/date())  
-[month()](../wiki/month())  
 [year()](../wiki/year())  
-[offset()](../wiki/offset())  

@@ -6,6 +6,7 @@ Type: `Number`
 
 ## Examples
 **Gets the milliseconds **:
+
     var millisecond = new DateTime('2015-02-21T10:45:30.500Z').millisecond();
 
 **Result**

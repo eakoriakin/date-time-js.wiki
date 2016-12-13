@@ -25,6 +25,7 @@
 [isDateTime()](../wiki/isdatetime)  
 [isUtc()](../wiki/isutc)  
 [parse()](../wiki/parse)  
+[parseTimeZone()](../wiki/parsetimezone)  
 
 # Properties
 [millisecond()](../wiki/millisecond)  

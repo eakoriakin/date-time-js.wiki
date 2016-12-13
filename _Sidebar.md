@@ -1,5 +1,5 @@
 # Constructors
-[new DateTime()](../wiki/parse) 
+[new DateTime()](../wiki/new-DateTime()) 
 
 # Methods
 [add()](../wiki/add)  

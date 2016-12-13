@@ -29,3 +29,4 @@
 [date()](../wiki/date)  
 [month()](../wiki/month)  
 [year()](../wiki/year)  
+[offset()](../wiki/offset)  

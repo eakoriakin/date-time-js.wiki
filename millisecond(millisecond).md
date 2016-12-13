@@ -2,7 +2,7 @@
 Sets the milliseconds of the date.
 
 ## Returns
-Current `DateTime` instance.
+Current `DateTime` instance.  
 Type: `DateTime`
 
 ## Examples

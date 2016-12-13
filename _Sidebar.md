@@ -28,6 +28,7 @@
 
 # Properties
 [millisecond()](../wiki/millisecond())  
+[millisecond()](../wiki/millisecond(millisecond))  
 [second()](../wiki/second())  
 [minute()](../wiki/minute())  
 [hour()](../wiki/hour())  

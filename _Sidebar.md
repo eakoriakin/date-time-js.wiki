@@ -21,6 +21,7 @@
 
 # Methods (static)
 [createEmpty()](../wiki/createEmpty())  
+[formatTimeZone()](../wiki/formatTimeZone())  
 [isDate()](../wiki/isDate())  
 [isDateTime()](../wiki/isDateTime())  
 [parse()](../wiki/parse())  

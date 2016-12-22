@@ -33,6 +33,7 @@
 [millisecond()](../wiki/millisecond())  
 [millisecond(millisecond)](../wiki/millisecond(millisecond))  
 [minute()](../wiki/minute())  
+[minute(minute)](../wiki/minute(minute))  
 [month()](../wiki/month())  
 [offset()](../wiki/offset())  
 [second()](../wiki/second())  

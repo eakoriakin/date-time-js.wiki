@@ -30,6 +30,7 @@
 # Properties
 [date()](../wiki/date())  
 [hour()](../wiki/hour())  
+[hour(hour)](../wiki/hour(hour))  
 [millisecond()](../wiki/millisecond())  
 [millisecond(millisecond)](../wiki/millisecond(millisecond))  
 [minute()](../wiki/minute())  

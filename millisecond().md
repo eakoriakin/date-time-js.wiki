@@ -8,8 +8,4 @@ Type: `Number`
 **Gets the milliseconds**:
 
     var date = new DateTime('2015-02-21T10:45:30.500Z');
-    var millisecond = date.millisecond();
-
-**Result**:
-
-    500
+    var millisecond = date.millisecond(); // 500

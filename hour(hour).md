@@ -15,8 +15,5 @@ Current `DateTime` instance.
 **Sets the hours**:
 
     var date = new DateTime('2015-02-21T10:45:30Z');
-    date.hour(15);
-
-**Result**:
-
-    '2015-02-21T15:45:30Z'
+    date.hour(15); // '2015-02-21T15:45:30Z'
+    date.hour(30); // '2015-02-22T06:45:30Z'

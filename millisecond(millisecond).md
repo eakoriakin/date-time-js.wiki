@@ -15,8 +15,9 @@ Current `DateTime` instance.
 **Sets the milliseconds**:
 
     var date = new DateTime('2015-02-21T10:45:30.000Z');
-    date.millisecond(10);
+    date.millisecond(10);   // '2015-02-21T10:45:30.010Z'
+    date.millisecond(1005); // '2015-02-21T10:45:31.005Z'
 
 **Result**:
 
-    '2015-02-21T10:45:30.010Z'
+    

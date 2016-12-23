@@ -15,8 +15,4 @@ Current `DateTime` instance.
 **Sets the seconds**:
 
     var date = new DateTime('2015-02-21T10:45:30Z');
-    date.second(10);
-
-**Result**:
-
-    '2015-02-21T10:45:10Z'
+    date.second(10); // '2015-02-21T10:45:10Z'

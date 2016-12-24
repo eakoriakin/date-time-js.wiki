@@ -1,11 +1,11 @@
 ## Summary
-Gets the year of the date.
+Gets the day of the month of the date.
 
 ## Returns
 Type: `Number`
 
 ## Examples
-**Gets the year**:
+**Gets the day of the month**:
 
     var date = new DateTime('2015-02-21T10:45:30Z');
-    var year = date.year(); // 2015
+    var dayOfMonth = date.date(); // 21

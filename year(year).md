@@ -14,4 +14,4 @@ Current `DateTime` instance.
 **Sets the year**:
 
     var date = new DateTime('2015-02-21T10:45:30Z');
-    date.year(2022); // '2022-03-21T10:45:30Z'
+    date.year(2022); // '2022-02-21T10:45:30Z'

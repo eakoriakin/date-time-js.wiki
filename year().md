@@ -7,5 +7,5 @@ Type: `number`
 ## Examples
 **Gets the year**:
 
-    var date = new DateTime('2015-02-21T10:45:30Z');
-    var year = date.year(); // 2015
+    let date = new DateTime('2015-02-21T10:45:30Z');
+    let year = date.year(); // 2015

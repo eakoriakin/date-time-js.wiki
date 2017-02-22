@@ -53,6 +53,7 @@ Type: `DateTime`
     
     new DateTime('1987-07-01T00:00:00Z') // '1987-07-01T00:00:00Z'
 
-    // Creates a DateTime from a string using a culture.
+**Creates a DateTime from a string using a culture**:
+
     new DateTime('2015/1/7', 'en-GB')    // '2015-07-01T00:00:00Z'
     new DateTime('2015/1/7', 'en-US')    // '2015-01-07T00:00:00Z'

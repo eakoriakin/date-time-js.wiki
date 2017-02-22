@@ -15,6 +15,6 @@ Current `DateTime` instance.
 ## Examples
 **Sets the day of the month**:
 
-    var date = new DateTime('2015-02-21T10:45:30Z');
+    let date = new DateTime('2015-02-21T10:45:30Z');
     date.date(15); // '2015-02-15T10:45:30Z'
     date.date(0);  // '2015-01-31T10:45:30Z'

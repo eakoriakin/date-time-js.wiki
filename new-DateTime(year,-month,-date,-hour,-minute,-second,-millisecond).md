@@ -4,24 +4,31 @@ Creates a DateTime instance.
 ## Parameters
 **`year`**  
 Type: `number`  
+A number representing the year.
 
-**`month`**  
+**`month`**  optional  
 Type: `number`  
+A number between 0 and 11, representing the month. 0 corresponds to January, 1 to February, and so on.
 
-**`date`**  
+**`date`**  optional  
 Type: `number`  
+A number representing the day of the month.
 
-**`hour`**  
+**`hour`**  optional  
 Type: `number`  
+A number between 0 and 23, representing the hours.
 
-**`minute`**  
+**`minute`**  optional  
 Type: `number`  
+A number between 0 and 59, representing the minutes.
 
-**`second`**  
+**`second`**  optional  
 Type: `number`  
+A number between 0 and 59, representing the seconds.
 
-**`millisecond`**  
+**`millisecond`**  optional  
 Type: `number`  
+A number between 0 and 999, representing the milliseconds.
 
 ## Returns
 Type: `DateTime`  

@@ -14,7 +14,7 @@ Current `DateTime` instance.
 ## Examples
 **Sets the milliseconds**:
 
-    var date = new DateTime('2015-02-21T10:45:30.000Z');
+    let date = new DateTime('2015-02-21T10:45:30.000Z');
     date.millisecond(10);   // '2015-02-21T10:45:30.010Z'
     date.millisecond(1005); // '2015-02-21T10:45:31.005Z'
 

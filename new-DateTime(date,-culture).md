@@ -6,7 +6,7 @@ Creates a DateTime instance.
 Type: `string | Date | DateTime`  
 String value representing a date, or a Date object, or a DateTime object.
 
-**`culture`**  optional  
+**`culture`**  _optional_  
 Type: `string`  
 Supported cultures: `'en-GB', 'en-US', 'ru-RU', 'uk-UA'`
 

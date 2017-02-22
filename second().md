@@ -2,7 +2,7 @@
 Gets the seconds of the date.
 
 ## Returns
-Type: `Number`
+Type: `number`
 
 ## Examples
 **Gets the seconds**:

@@ -14,7 +14,7 @@ Current `DateTime` instance.
 ## Examples
 **Sets the minutes**:
 
-    var date = new DateTime('2015-02-21T10:45:30Z');
+    let date = new DateTime('2015-02-21T10:45:30Z');
     date.minute(10);  // '2015-02-21T10:55:30Z'
     date.minute(100); // '2015-02-21T10:56:40Z'
 

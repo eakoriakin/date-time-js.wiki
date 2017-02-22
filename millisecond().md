@@ -2,7 +2,7 @@
 Gets the milliseconds of the date.
 
 ## Returns
-Type: `Number`
+Type: `number`
 
 ## Examples
 **Gets the milliseconds**:

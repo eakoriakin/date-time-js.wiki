@@ -7,5 +7,5 @@ Type: `number`
 ## Examples
 **Gets the hours**:
 
-    var date = new DateTime('2015-02-21T10:45:30Z');
-    var hour = date.hour(); // 10
+    let date = new DateTime('2015-02-21T10:45:30Z');
+    let hour = date.hour(); // 10

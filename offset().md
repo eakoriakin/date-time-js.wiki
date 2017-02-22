@@ -1,5 +1,5 @@
 ## Summary
-Gets the offset from UTC of the date.
+Gets the UTC offset of the date.
 
 ## Returns
 Type: `number`

@@ -39,6 +39,7 @@
 [month()](../wiki/month())  
 [month(month)](../wiki/month(month))  
 [offset()](../wiki/offset())  
+[offset(offset)](../wiki/offset(offset))  
 [second()](../wiki/second())  
 [second(second)](../wiki/second(second))  
 [year()](../wiki/year())  

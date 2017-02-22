@@ -2,7 +2,7 @@
 Gets the day of the month of the date.
 
 ## Returns
-Type: `Number`
+Type: `number`
 
 ## Examples
 **Gets the day of the month**:

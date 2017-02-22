@@ -2,7 +2,7 @@
 Gets the month of the date.
 
 ## Returns
-Type: `Number`  
+Type: `number`  
 A number between 0 and 11, representing the month. 0 corresponds to January, 1 to February, and so on.
 
 ## Examples

@@ -47,7 +47,7 @@ Type: `DateTime`
     new DateTime('21 лютий 15');          // '2015-02-21T00:00:00Z'
     
     new DateTime('Feb 21, 15');           // '2015-02-21T00:00:00Z'
-    new DateTime('Feb21,15');            // '2015-02-21T00:00:00Z'
+    new DateTime('Feb21,15');             // '2015-02-21T00:00:00Z'
     new DateTime('Feb 21, 2015');         // '2015-02-21T00:00:00Z'
     new DateTime('Feb21,2015');           // '2015-02-21T00:00:00Z'
     

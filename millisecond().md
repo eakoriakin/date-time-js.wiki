@@ -7,5 +7,5 @@ Type: `number`
 ## Examples
 **Gets the milliseconds**:
 
-    var date = new DateTime('2015-02-21T10:45:30.500Z');
-    var millisecond = date.millisecond(); // 500
+    let date = new DateTime('2015-02-21T10:45:30.500Z');
+    let millisecond = date.millisecond(); // 500

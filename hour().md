@@ -2,7 +2,7 @@
 Gets the hours of the date.
 
 ## Returns
-Type: `Number`
+Type: `number`
 
 ## Examples
 **Gets the hours**:

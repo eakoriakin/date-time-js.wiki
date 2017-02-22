@@ -3,7 +3,7 @@ Sets the year of the date.
 
 ## Parameters
 **`year`**  
-Type: `Number`  
+Type: `number`  
 A number representing the year.
 
 ## Returns

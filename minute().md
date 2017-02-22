@@ -7,5 +7,5 @@ Type: `number`
 ## Examples
 **Gets the minutes**:
 
-    var date = new DateTime('2015-02-21T10:45:30Z');
-    var minute = date.minute(); // 45
+    let date = new DateTime('2015-02-21T10:45:30Z');
+    let minute = date.minute(); // 45

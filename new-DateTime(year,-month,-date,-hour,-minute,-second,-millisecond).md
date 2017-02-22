@@ -6,27 +6,27 @@ Creates a DateTime instance.
 Type: `number`  
 A number representing the year.
 
-**`month`**  optional  
+**`month`**  _optional_  
 Type: `number`  
 A number between 0 and 11, representing the month. 0 corresponds to January, 1 to February, and so on.
 
-**`date`**  optional  
+**`date`**  _optional_  
 Type: `number`  
 A number representing the day of the month.
 
-**`hour`**  optional  
+**`hour`**  _optional_  
 Type: `number`  
 A number between 0 and 23, representing the hours.
 
-**`minute`**  optional  
+**`minute`**  _optional_  
 Type: `number`  
 A number between 0 and 59, representing the minutes.
 
-**`second`**  optional  
+**`second`**  _optional_  
 Type: `number`  
 A number between 0 and 59, representing the seconds.
 
-**`millisecond`**  optional  
+**`millisecond`**  _optional_  
 Type: `number`  
 A number between 0 and 999, representing the milliseconds.
 

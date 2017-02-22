@@ -34,5 +34,13 @@ A number between 0 and 999, representing the milliseconds.
 Type: `DateTime`  
 
 ## Examples
-**Creates a DateTime from a Date object**:
+**Creates a DateTime**:
+
+    new DateTime(2015)                         // '2015-01-01T00:00:00Z'
+    new DateTime(2015, 1)                      // '2015-02-01T00:00:00Z'
+    new DateTime(2015, 1, 10)                  // '2015-02-10T00:00:00Z'
+    new DateTime(2015, 1, 10, 15)              // '2015-02-10T15:00:00Z'
+    new DateTime(2015, 1, 10, 15, 30)          // '2015-02-10T15:30:00Z'
+    new DateTime(2015, 1, 10, 15, 30, 45)      // '2015-02-10T15:30:45Z'
+    new DateTime(2015, 1, 10, 15, 30, 45, 500) // '2015-02-10T15:30:45.500Z'
 

@@ -3,7 +3,7 @@ Sets the hours of the date.
 
 ## Parameters
 **`hour`**  
-Type: `Number`  
+Type: `number`  
 A number between 0 and 23, representing the hours.  
 If a specified number is outside the expected range, the date information is updated accordingly. For example, if number of hours is 30, the day of month is incremented by 1, and 6 is used for the hours.
 

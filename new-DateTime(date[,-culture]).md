@@ -8,7 +8,7 @@ String value representing a date, or a Date object, or a DateTime object.
 
 **`culture`**  
 Type: `string`  
-Supports cultures: `'en-GB', 'en-US', 'ru-RU', 'uk-UA'`
+Supported cultures: `'en-GB', 'en-US', 'ru-RU', 'uk-UA'`
 
 ## Returns
 Type: `DateTime`  

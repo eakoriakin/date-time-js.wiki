@@ -14,12 +14,12 @@ Supports cultures: `'en-GB', 'en-US', 'ru-RU', 'uk-UA'`
 Type: `DateTime`  
 
 ## Examples
-**Creates a DateTime**:
+**Creates a DateTime from a Date object**:
 
-    // Creates a DateTime from a Date object.
     new DateTime(new Date(2015, 1, 7, 12, 0, 7)); // '2015-02-07T12:00:07Z'
 
-    // Creates a DateTime from a string.
+**Creates a DateTime from a string**:
+
     new DateTime('7')                    // '2015-02-07T00:00:00Z' (Takes a current year and month)
     new DateTime('1/7')                  // '2015-07-01T00:00:00Z' (Takes a current year)
     new DateTime('1/7/87')               // '1987-07-01T00:00:00Z'

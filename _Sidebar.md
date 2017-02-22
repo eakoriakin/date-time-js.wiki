@@ -1,5 +1,6 @@
 # Constructors
-[new DateTime()](../wiki/new-DateTime()) 
+[new DateTime()](../wiki/new-DateTime())  
+[new DateTime(year, month, date, hour, minute, second)](../wiki/new-DateTime(year, month, date, hour, minute, second))  
 
 # Methods
 [add()](../wiki/add())  

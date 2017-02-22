@@ -3,7 +3,7 @@ Sets the milliseconds of the date.
 
 ## Parameters
 **`millisecond`**  
-Type: `Number`  
+Type: `number`  
 A number between 0 and 999, representing the milliseconds.  
 If a specified number is outside the expected range, the date information is updated accordingly. For example, if number of milliseconds is 1005, the number of seconds is incremented by 1, and 5 is used for the milliseconds.
 

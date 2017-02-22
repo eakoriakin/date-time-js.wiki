@@ -3,7 +3,7 @@ Sets the minutes of the date.
 
 ## Parameters
 **`minute`**  
-Type: `Number`  
+Type: `number`  
 A number between 0 and 59, representing the minutes.  
 If a specified number is outside the expected range, the date information is updated accordingly. For example, if number of minutes is 100, the number of hours is incremented by 1, and 40 is used for the minutes.
 

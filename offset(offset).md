@@ -1,5 +1,5 @@
 ## Summary
-Sets the offset from UTC of the date.
+Sets the UTC offset of the date.
 
 ## Parameters
 **`offset`**  

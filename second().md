@@ -7,5 +7,5 @@ Type: `number`
 ## Examples
 **Gets the seconds**:
 
-    var date = new DateTime('2015-02-21T10:45:30Z');
-    var second = date.second(); // 30
+    let date = new DateTime('2015-02-21T10:45:30Z');
+    let second = date.second(); // 30

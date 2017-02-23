@@ -16,7 +16,7 @@
 [isLess()](../wiki/isLess())  
 [isLessOrEqual()](../wiki/isLessOrEqual())  
 [isUtc()](../wiki/isUtc())  
-[subtract()](../wiki/subtract())  
+[subtract(value, unit)](../wiki/subtract(value, unit))  
 [toDate()](../wiki/toDate())  
 [toUtc()](../wiki/toUtc())  
 [valueOf()](../wiki/valueOf())  

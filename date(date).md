@@ -10,7 +10,7 @@ For example, if the day of the month is 0, the date is set to the last day of th
 
 ## Returns
 Type: `DateTime`  
-Current `DateTime` instance.
+The current DateTime instance.
 
 ## Examples
 **Sets the day of the month**:

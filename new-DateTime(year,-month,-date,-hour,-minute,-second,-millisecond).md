@@ -30,9 +30,6 @@ A number between 0 and 59, representing the seconds.
 Type: `number`  
 A number between 0 and 999, representing the milliseconds.
 
-## Returns
-Type: `DateTime`  
-
 ## Examples
 **Creates an instance of DateTime**:
 

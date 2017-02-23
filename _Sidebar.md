@@ -4,7 +4,7 @@
 [new DateTime(year, month, date, hour, minute, second, millisecond)](../wiki/new-DateTime(year, month, date, hour, minute, second, millisecond))  
 
 # Methods
-[add()](../wiki/add())  
+[add(value, unit)](../wiki/add(value, unit))  
 [copy()](../wiki/copy())  
 [difference()](../wiki/difference())  
 [format()](../wiki/format())  

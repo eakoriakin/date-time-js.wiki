@@ -9,7 +9,7 @@ If a specified number is outside the expected range, the date information is upd
 
 ## Returns
 Type: `DateTime`  
-Current `DateTime` instance.
+The current DateTime instance.
 
 ## Examples
 **Sets the month**:

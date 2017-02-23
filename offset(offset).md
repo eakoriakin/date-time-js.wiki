@@ -8,7 +8,7 @@ A number between -720 and 840, representing the offset.
 
 ## Returns
 Type: `DateTime`  
-Current `DateTime` instance.
+The current DateTime instance.
 
 ## Examples
 **Sets the offset**:

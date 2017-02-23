@@ -1,5 +1,5 @@
 ## Summary
-Creates a DateTime instance for the current date and time.
+Creates an instance of DateTime for the current date and time.
 
 ## Returns
 Type: `DateTime`  

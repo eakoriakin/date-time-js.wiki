@@ -8,7 +8,7 @@ A number representing the year.
 
 ## Returns
 Type: `DateTime`  
-Current `DateTime` instance.
+The current DateTime instance.
 
 ## Examples
 **Sets the year**:

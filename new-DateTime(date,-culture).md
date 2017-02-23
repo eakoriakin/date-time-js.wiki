@@ -11,9 +11,6 @@ Type: `string`
 The culture of the date.  
 Supported cultures: `'en-GB', 'en-US', 'ru-RU', 'uk-UA'`
 
-## Returns
-Type: `DateTime`  
-
 ## Examples
 **Creates an instance of DateTime from a Date object**:
 

@@ -1,5 +1,5 @@
 ## Summary
-Creates a DateTime instance.  
+Creates an instance of DateTime.  
 
 ## Parameters
 **`year`**  
@@ -34,7 +34,7 @@ A number between 0 and 999, representing the milliseconds.
 Type: `DateTime`  
 
 ## Examples
-**Creates a DateTime**:
+**Creates an instance of DateTime**:
 
     new DateTime(2015);                         // '2015-01-01T00:00:00Z'
     new DateTime(2015, 1);                      // '2015-02-01T00:00:00Z'

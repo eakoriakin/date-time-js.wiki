@@ -8,7 +8,7 @@ An amount of time.
 
 **`unit`**  
 Type: `string`  
-A unit of time (year, quarter, month, week, day, hour, minute, second, millisecond).
+A unit of time (`'year'`, `'quarter'`, `'month'`, `'week'`, `'day'`, `'hour'`, `'minute'`, `'second'`, `'millisecond'`).
 
 ## Returns
 Type: `DateTime`  

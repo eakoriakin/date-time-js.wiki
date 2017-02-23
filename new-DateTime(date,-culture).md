@@ -4,7 +4,7 @@ Creates an instance of DateTime.
 ## Parameters
 **`date`**  
 Type: `string | Date | DateTime`  
-String value representing a date, or a Date object, or a DateTime object.
+String value representing a date, or Date object, or DateTime object.
 
 **`culture`**  _optional_  
 Type: `string`  

@@ -5,6 +5,6 @@ Creates an instance of DateTime for the current date and time.
 Type: `DateTime`  
 
 ## Examples
-**Creates a DateTime instance**:
+**Creates an instance of DateTime**:
 
     new DateTime();

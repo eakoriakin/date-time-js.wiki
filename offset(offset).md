@@ -4,7 +4,7 @@ Sets the UTC offset of the date. Does not change the time.
 ## Parameters
 **`offset`**  
 Type: `number | string`  
-A number between -720 and 840, or a string representing the offset. The string can be in one of the following formats 'Z', '00:00', '-00:00', '+00:00', '01:30', '-01:30', '+01:30', 'GMTZ', 'GMT+01:30', 'GMT-01:30'.
+A number between -720 and 840, or a string representing the offset. The string can be in one of the following formats `'Z', '00:00', '-00:00', '+00:00', '01:30', '-01:30', '+01:30', 'GMTZ', 'GMT+01:30', 'GMT-01:30'`.
 
 ## Returns
 Type: `DateTime`  

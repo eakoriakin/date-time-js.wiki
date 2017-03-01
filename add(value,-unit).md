@@ -1,5 +1,5 @@
 ## Summary
-Adds time to the date. If a unit of time is 'offset' then the method adds an offset to the date after converting it to minutes.
+Adds time to the date. If a unit of time is 'offset' then the method adds an offset to the date after converting it to minutes (it does not change the offset of the date).
 
 ## Parameters
 **`value`**  

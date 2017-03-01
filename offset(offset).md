@@ -1,5 +1,5 @@
 ## Summary
-Sets the UTC offset of the date. Does not change the time.
+Sets the UTC offset of the date. Does not change the time of the date.
 
 ## Parameters
 **`offset`**  

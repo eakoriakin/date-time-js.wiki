@@ -1,6 +1,6 @@
 # Constructors
 [new DateTime()](../wiki/new-DateTime())  
-[new DateTime(date, culture)](../wiki/new-DateTime(date, culture))  
+[new DateTime(date,culture)](../wiki/new-DateTime(date,%20culture))  
 [new DateTime(year, month, date, hour, minute, second, millisecond)](../wiki/new-DateTime(year, month, date, hour, minute, second, millisecond))  
 
 # Methods
